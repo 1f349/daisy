@@ -1,6 +1,6 @@
 module github.com/1f349/daisy
 
-go 1.26
+go 1.26.0
 
 require (
 	git.sr.ht/~sircmpwn/tokidoki v0.0.0-20250116163541-8085f6878f95
@@ -36,10 +36,10 @@ require (
 	github.com/rs/zerolog v1.35.1 // indirect
 	github.com/teambition/rrule-go v1.8.2 // indirect
 	github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e // indirect
-	golang.org/x/crypto v0.54.0 // indirect
+	golang.org/x/crypto v0.60.0 // indirect
 	golang.org/x/exp v0.0.0-20260709172345-9ea1abe57597 // indirect
-	golang.org/x/net v0.57.0 // indirect
-	golang.org/x/sys v0.47.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
 )
 
 replace github.com/emersion/go-webdav => github.com/1f349/go-webdav v0.6.0-patch.3
