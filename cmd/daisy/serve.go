@@ -4,13 +4,14 @@ import (
 	"context"
 	"encoding/json"
 	"flag"
+	"os"
+	"path/filepath"
+
 	"github.com/1f349/daisy"
 	"github.com/1f349/violet/utils"
 	"github.com/charmbracelet/log"
 	"github.com/google/subcommands"
 	"github.com/mrmelon54/exit-reload"
-	"os"
-	"path/filepath"
 )
 
 type serveCmd struct {
